@@ -4,5 +4,5 @@ ReadingNodes is used to record what i see, what i hear, and what i feel.
 - Linux
     * Shell Command
     * [Vim](https://github.com/amare/ReadingNotes/wiki/Vim "悬停显示")
-    * [[my internal link|Vim]]
+    * [[my internal link|Shell Command]]
 

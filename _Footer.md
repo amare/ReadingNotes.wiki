@@ -1,1 +1,2 @@
-GOOD GOOD STUDY, DAY DAY UP.
+| [GOOD GOOD STUDY]() | [DAY DAY UP]() |
+--- | --- 

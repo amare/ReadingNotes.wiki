@@ -1,2 +1,2 @@
-* [GOOD GOOD]
-* [DAY DAY]
+* [GOOD GOOD]()
+* [DAY DAY]()

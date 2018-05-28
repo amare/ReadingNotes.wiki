@@ -26,8 +26,8 @@ chmod u-s filename
 chmod g+s filename
 # 取消guid设置
 chmod g-s filename
-# 设置guid
+# 设置stick bit
 chmod o+t filename
-# 取消guid设置
+# 取消stick bit
 chmod o-t filename
 ```

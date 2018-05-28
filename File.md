@@ -1,3 +1,6 @@
+# Index
+* [Permission](#Permission)
+
 ## Permission
 ### suid、sgid 和 sticky bit
  * suid(set user id) - 设置文件所有者权限的可执行位，其它用户则能够以文件所有者的身份执行该文件。
@@ -33,6 +36,5 @@ chmod o+t filename
 chmod o-t filename
 ```
 
-[What is SUID, SGID and Sticky bit ?](https://www.thegeekdiary.com/what-is-suid-sgid-and-sticky-bit/)
-
-[How to Set and View StickyBit, SUID & SGID in Linux with Examples](https://linoxide.com/how-tos/stickbit-suid-guid/)
+|[What is SUID, SGID and Sticky bit ?](https://www.thegeekdiary.com/what-is-suid-sgid-and-sticky-bit/)|[How to Set and View StickyBit, SUID & SGID in Linux with Examples](https://linoxide.com/how-tos/stickbit-suid-guid/)|
+|---|---|

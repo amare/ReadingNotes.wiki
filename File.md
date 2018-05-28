@@ -1,7 +1,8 @@
 ## Permission
-### suid sgid
- * suid - set user id 设置文件所有者权限的可执行位。
- * sgid - set group id 设置同组用户权限的可执行位。
+### suid、sgid 和 sticky bit
+ * suid - set user id 设置文件所有者权限的可执行位
+ * sgid - set group id 设置同组用户权限的可执行位
+ * stick bit - 当目录的stick bit被设置时，尽管某用户可能对该目录下不属于自己的文件或目录具备写权限，此时却不能对这些文件或目录进行删除、重命名以及移动操作
 
 #### 如何让每个用户更改自己的密码？
 ```bash
@@ -15,7 +16,7 @@ ls -l /bin/passwd
 -rwsr-xr-x. 1 root root 27832 Jun 10  2014 /bin/passwd
 ```
 从上面指令可以看到，`passwd`命令文件的所有者为root，其可执行位被设置为s。故当普通用户通过`passwd`命令来更改密码时，进程的euid被设置为root的uid，而root用户具备`/etc/passwd`文件的写权限，进而普通用户可以实现对`/etc/passwd`文件进行修改。
-#### suid的设置
+#### suid、guid的设置
 ```bash
 # 设置suid
 chmod u+s filename

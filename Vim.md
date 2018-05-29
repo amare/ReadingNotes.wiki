@@ -1,4 +1,4 @@
-# Index
+# Quick Navigation
  * [Tutorial](#Tutorial)
    * [分屏功能](#分屏功能)
      * [开启分屏](#开启分屏)

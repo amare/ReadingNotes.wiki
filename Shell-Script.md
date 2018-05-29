@@ -1,4 +1,10 @@
 # Quick Navigation
+ * [流程控制](#流程控制)
+   * [if](#if)
+ * [Shell字符串](#Shell字符串)
+   * [双引号](#双引号)
+   * [单引号](#单引号)
+   * [字符串拼接](#字符串拼接)
 
 ## 流程控制
 ### if
@@ -24,14 +30,16 @@ fi
 ```
 
 ## Shell字符串
-### 双引号 - 双引号里可以出现变量和转义字符
+### 双引号
+双引号里可以出现变量和转义字符
 ```bash
    your_name='Alex'
    printf "Hello, I know you are \"$your_name\"! \n"    #Hello, I know you are "Alex"!
    echo "Hello, I know you are \"$your_name\"! \n"      #Hello, I know you are "Alex"! \n
 
 ```
-### 单引号 - 单引号里的任何字符都会原样输出，变量和转义无效
+### 单引号
+单引号里的任何字符都会原样输出，变量和转义无效
 ```bash
    your_name='Alex'
    printf 'Hello, I know you are \"$your_name\"! \n'    #Hello, I know you are "$your_name"!

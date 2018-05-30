@@ -3,10 +3,15 @@
 * [awk](#awk)
 * [test](#test)
 * [grep](#grep)
+* [less](#less)
 
 ## find
 ## awk
 ## test
+## less
+### 导航
+> m a    ->    使用字符a标记当前位置
+> ' a    ->    导航至字符a标记的位置
 ## grep
 ### 参数
 > -i    ->    忽略字符大小写  

@@ -1,5 +1,10 @@
 # Quick Navigation
+* [find](#find)
+* [awk](#awk)
+* [test](#test)
+* [grep](#grep)
 
-### find
-### awk
-### test
+## find
+## awk
+## test
+## grep

@@ -1,4 +1,6 @@
 # Quick Navigation
+* [Git Commands](#Git Commands)
+* [TroubleShooting](#TroubleShooting)
 
 ## Git Commands
 ### git add
@@ -6,7 +8,7 @@
 ### git push
 ### git remote
 
----
+===========================
 
 ## TroubleShooting
 ### 撤销已经push到远端的提交

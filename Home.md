@@ -14,4 +14,6 @@ ReadingNodes is used to record what i see, what i hear, and what i feel.
 - Big Data
   * [Kubenetes](https://github.com/amare/ReadingNotes/wiki/Kubenetes)
 
+- [In A Word](https://github.com/amare/ReadingNotes/wiki/In-A-Word)
+
 [Jump to top](#about-this-wiki)

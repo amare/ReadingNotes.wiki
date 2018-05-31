@@ -1,6 +1,6 @@
 # Quick Navigation
 * [Git Commands](#Git Commands)
-* [TroubleShooting](#TroubleShooting)
+* [Examples](#Examples)
 
 ## Git Commands
 ### git add
@@ -10,7 +10,7 @@
 ### git remote
 
 
-## TroubleShooting
+## Examples
 ### 撤销已经push到远端的提交
 ```bash
 git log --oneline --decorate - graph         #查看提交日志

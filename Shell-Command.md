@@ -2,8 +2,9 @@
 * [find](#find)
 * [awk](#awk)
 * [test](#test)
-* [grep](#grep)
 * [less](#less)
+* [grep](#grep)
+* [sed](#sed)
 
 ## find
 ## awk
@@ -61,4 +62,11 @@ grep end$ filename          #查找以end结束的行
 grep ^$ filename            #查找空行
 ##############################################
 
+```
+
+## sed
+### 替换
+```bash
+sed 's/old/new/g' 
+sed 's/old//g'
 ```

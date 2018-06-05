@@ -5,6 +5,8 @@
 * [less](#less)
 * [grep](#grep)
 * [sed](#sed)
+* [md5sum](#md5sum)
+* [sha1sum](#sha1sum)
 
 ## find
 ## awk
@@ -70,3 +72,6 @@ grep ^$ filename            #查找空行
 sed 's/old/new/g' 
 sed 's/old//g'
 ```
+
+## md5sum
+## sha1sum

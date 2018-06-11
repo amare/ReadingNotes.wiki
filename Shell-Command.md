@@ -7,6 +7,7 @@
 * [sed](#sed)
 * [md5sum](#md5sum)
 * [sha1sum](#sha1sum)
+* [top](#top)
 
 ## find
 ## awk
@@ -75,3 +76,5 @@ sed 's/old//g'
 
 ## md5sum
 ## sha1sum
+## top
+实时显示进程动态

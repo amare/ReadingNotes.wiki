@@ -8,6 +8,7 @@
 * [md5sum](#md5sum)
 * [sha1sum](#sha1sum)
 * [top](#top)
+* [cp](#cp)
 
 ## find
 ## awk
@@ -78,3 +79,7 @@ sed 's/old//g'
 ## sha1sum
 ## top
 实时显示进程动态
+## cp
+```bash
+cp -a /source_directory/. dest_directory        # 拷贝原文件夹下的所有文件到目标文件夹，保留文件所有属性（比如软链，时间戳）
+```

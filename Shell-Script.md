@@ -9,7 +9,16 @@
    * [字符串拼接](#字符串拼接)
 ## 特殊符号
 ```bash
-&> file        #将标准输出和错误输出到同一文件中
+# redirect
+0 #标准输入stdin
+> #重定向输出
+1 #标准输出stdout，系统默认重定向为标准输出，即 > 等同于 1>
+2 #标准错误stderr
+command > /dev/null 2>&1        #将标准输出和错误输出全部输出到空设备中，即舍弃所有信息
+command &> log                  #将标准输出和错误输出到日志
+[reference](https://blog.csdn.net/ithomer/article/details/9288353)
+
+# script
 $@             #所有参数的列表
 $*             #以单字符串的形式传递给脚本的参数
 $0             #脚本本身的名字

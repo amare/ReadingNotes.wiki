@@ -10,10 +10,11 @@
 ## 特殊符号
 ```bash
 # redirect
-0 #标准输入stdin
-> #重定向输出
-1 #标准输出stdout，系统默认重定向为标准输出，即 > 等同于 1>
-2 #标准错误stderr
+0        #标准输入stdin
+<        #输入重定向
+>        #重定向输出
+1        #标准输出stdout，系统默认重定向为标准输出，即 > 等同于 1>
+2        #标准错误stderr
 command > /dev/null 2>&1        #将标准输出和错误输出全部输出到空设备中，即舍弃所有信息
 command &> log                  #将标准输出和错误输出到日志
 [reference](https://blog.csdn.net/ithomer/article/details/9288353)

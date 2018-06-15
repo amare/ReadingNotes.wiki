@@ -1,15 +1,39 @@
 
 ## 前期准备
-1. 交换按键ctrl和caps
+1. **交换按键ctrl和caps**
 ```bash
 vim ~/.bashrc
 setxkbmap -option crtl:swapcaps
 ```
-2. 创建tmux配置文件
+2. **创建tmux配置文件**
 ```bash
 touch ~/.tmux.conf
 ```
-3. 自定义按键
+3. **自定义按键**  
 包括重置快捷键前缀Prefix以及其它功能快捷键，参考：[Tmux 配置](https://github.com/amare/ReadingNotes/blob/master/linux/.tmux.conf)
+4. **快速应用配置**  
+```bash
+vim ~/.tmux.conf
+bind r source-file ~/.tmux.conf \; display "Reloaded!" 
+```
 
-## 
+## 窗口操作
+```bash
+Prefix-c            #创建新的窗口
+exit,C-d            #退出当前窗口
+Prefix-n            #切换到下一个窗口(next)
+Prefix-p            #切换到上一个窗口(previous)
+
+Prefix-w            #列出所有窗口,便于快速切换
+Prefix-C-l          #跳转到上一个工作窗口
+```
+
+## 面板操作
+```bash
+Prefix-h            #切换到左侧面板
+Prefix-l            #切换到右侧面板
+Prefix-k            #切换到上侧面板
+Prefix-j            #切换到下侧面板
+
+Prefix-q            #显示当前窗口所有面板编号,输入编号跳转到相应面板
+```

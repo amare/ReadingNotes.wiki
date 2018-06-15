@@ -30,10 +30,19 @@ Prefix-C-l          #跳转到上一个工作窗口
 
 ## 面板操作
 ```bash
+Prefix--            #在下侧创建一个新的面板
+Prefix-\            #在右侧创建一个新的面板
+Prefix-x            #关闭当前面板
+
 Prefix-h            #切换到左侧面板
 Prefix-l            #切换到右侧面板
 Prefix-k            #切换到上侧面板
 Prefix-j            #切换到下侧面板
 
 Prefix-q            #显示当前窗口所有面板编号,输入编号跳转到相应面板
+Prefix-;            #跳转到上一个工作面板
 ```
+## 会话操作
+```bash
+Prefix-d            #后台运行会话，退出tmux
+Prefix-s            #列出所有会话,方便快速选择

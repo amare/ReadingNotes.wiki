@@ -38,4 +38,6 @@
 
 
 ### Search
+```bash
 :search_word\c                #忽略大小写
+```

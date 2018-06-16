@@ -35,3 +35,7 @@
     ^w + -                    #减小当前分屏尺寸
     ^w + +                    #扩大当前分屏尺寸
 [VIM的分屏功能](https://coolshell.cn/articles/1679.html)
+
+
+### Search
+:search_word\c                #忽略大小写

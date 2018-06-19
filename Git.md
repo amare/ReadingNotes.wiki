@@ -8,6 +8,9 @@
 ### git push
 ### git diff
 ### git remote
+### git stash
+保存当前的工作进度，回溯到上一个提交点，获得一个干净的工作区。  
+[git-stash用法小结](https://www.cnblogs.com/tocy/p/git-stash-reference.html)
 
 
 ## Examples

@@ -9,6 +9,8 @@
 * [sha1sum](#sha1sum)
 * [top](#top)
 * [cp](#cp)
+* [netstat](#netstat)
+* [lsof][#lsof]
 
 ## find
 ## awk
@@ -83,3 +85,7 @@ sed 's/old//g'
 ```bash
 cp -a /source_directory/. dest_directory        # 拷贝原文件夹下的所有文件到目标文件夹，保留文件所有属性（比如软链，时间戳）
 ```
+## netstat
+显示当前网络状态
+## lsof
+查看当前打开的文件,在linux中所有事物都是以文件形式存在,包括网络连接及硬件设备.

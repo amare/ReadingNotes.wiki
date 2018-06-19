@@ -10,7 +10,7 @@
 * [top](#top)
 * [cp](#cp)
 * [netstat](#netstat)
-* [lsof][#lsof]
+* [lsof](#lsof)
 
 ## find
 ## awk

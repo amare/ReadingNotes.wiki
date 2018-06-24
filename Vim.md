@@ -41,3 +41,16 @@
 ```bash
 :search_word\c                #忽略大小写
 ```
+
+### 匹配符号内容的操作
+```bash
+yi' yi" yi< yi( yi[ yi{            #复制配对符号内的内容
+ya' ya" ya< ya( ya[ ya{            #复制配对符号内的内容以及配对符号
+ci' yi" yi< yi( yi[ yi{            #替换配对符号内的内容
+ca' ya" ya< ya( ya[ ya{            #替换配对符号内的内容以及配对符号
+di' yi" yi< yi( yi[ yi{            #删除配对符号内的内容
+da' ya" ya< ya( ya[ ya{            #删除配对符号内的内容以及配对符号
+vi' yi" yi< yi( yi[ yi{            #选中配对符号内的内容
+va' ya" ya< ya( ya[ ya{            #选中配对符号内的内容以及配对符号
+
+```

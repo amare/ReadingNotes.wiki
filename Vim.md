@@ -60,6 +60,10 @@ va' va" va< va( va[ va{            #选中配对符号内的内容以及配对�
 :m,ns/old/new                                   #替换第m行到第n行中每一行的第一个字符串old为new
 :m,ns/old/new/g                                 #替换第m行到第n行中每一行所有字符串old为new
 #--------------
-:%s/old/new/g(equal to :g/old/s//new/g)            #替换全部行中所有字符串old为new
-:%s+/parent/old/+/parent2/new/+g                   #替换全部行中所有字符串/parent/old/为/parent2/new/,其中使用了+作为新的分隔符
+:%s/old/new/g(equal to :g/old/s//new/g)         #替换全部行中所有字符串old为new
+:%s+/parent/old/+/parent2/new/+g                #替换全部行中所有字符串/parent/old/为/parent2/new/,其中使用了+作为新的分隔符
+```
+### 显示历史命令
+```bash
+q:            #显示历史命令
 ```

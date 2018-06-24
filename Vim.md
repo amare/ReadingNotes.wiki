@@ -46,11 +46,20 @@
 ```bash
 yi' yi" yi< yi( yi[ yi{            #复制配对符号内的内容
 ya' ya" ya< ya( ya[ ya{            #复制配对符号内的内容以及配对符号
-ci' yi" yi< yi( yi[ yi{            #替换配对符号内的内容
-ca' ya" ya< ya( ya[ ya{            #替换配对符号内的内容以及配对符号
-di' yi" yi< yi( yi[ yi{            #删除配对符号内的内容
-da' ya" ya< ya( ya[ ya{            #删除配对符号内的内容以及配对符号
-vi' yi" yi< yi( yi[ yi{            #选中配对符号内的内容
-va' ya" ya< ya( ya[ ya{            #选中配对符号内的内容以及配对符号
+#----------------------
+ci' ci" ci< ci( ci[ ci{            #替换配对符号内的内容
+ca' ca" ca< ca( ca[ ca{            #替换配对符号内的内容以及配对符号
+di' di" di< di( di[ di{            #删除配对符号内的内容
+da' da" da< da( da[ da{            #删除配对符号内的内容以及配对符号
+vi' vi" vi< vi( vi[ vi{            #选中配对符号内的内容
+va' va" va< va( va[ va{            #选中配对符号内的内容以及配对符号
+```
 
+### 替换字符串
+```bash
+:m,ns/old/new                                   #替换第m行到第n行中每一行的第一个字符串old为new
+:m,ns/old/new/g                                 #替换第m行到第n行中每一行所有字符串old为new
+#--------------
+:%s/old/new/g(equal to :g/old/s//new/g)            #替换全部行中所有字符串old为new
+:%s+/parent/old/+/parent2/new/+g                   #替换全部行中所有字符串/parent/old/为/parent2/new/,其中使用了+作为新的分隔符
 ```

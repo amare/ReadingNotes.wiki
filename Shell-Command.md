@@ -1,4 +1,5 @@
 # Quick Navigation
+* [Short Key](#short-key)
 * [find](#find)
 * [awk](#awk)
 * [test](#test)
@@ -11,7 +12,34 @@
 * [cp](#cp)
 * [netstat](#netstat)
 * [lsof](#lsof)
+## Short Key
+```bash
+# ^ is equal to Ctrl
+# A is equal to Alt
 
+# --- Move ---
+^a               #光标移至行首
+^e               #光标移至行末
+^b               #光标左移一个字符
+^f               #光标右移一个字符
+A+b              #光标右移一个单词
+A+f              #光标右移一个单词
+# --- Delete ---
+^d               #删除光标所在的字符
+^h               #删除光标前一个字符
+^w               #删除光标前的一个单词
+A+d            #删除光标后的一个单词
+^u               #删除光标前至行首的所有内容
+^k               #删除光标至行末的所有内容
+
+^y               #粘贴或恢复上次的删除
+# --- Change ---
+^t               #交换光标前的两个字符
+A+t              #交换光标前的两个单词
+A+u              #光标当前至词末大写
+A+l              #光标当前至词末小写
+A+c              #光标当前所在字母大写
+```
 ## find
 ## awk
 ## test

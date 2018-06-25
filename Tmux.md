@@ -46,3 +46,9 @@ Prefix-;            #跳转到上一个工作面板
 ```bash
 Prefix-d            #后台运行会话，退出tmux
 Prefix-s            #列出所有会话,方便快速选择
+
+tmux ls                                #在终端列出所有会话
+tmux create -s session_name            #在终端创建名为session_name的会话
+tmux attach -t num                     #在终端进入编号为num的会话
+tmux kill-session -t num               #在终端删除编号为num的会话
+```

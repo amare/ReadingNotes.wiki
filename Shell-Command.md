@@ -1,5 +1,5 @@
 # Quick Navigation
-* [Short Key](#short-key)
+* [Short Key](#terminal)
 * [find](#find)
 * [awk](#awk)
 * [test](#test)
@@ -12,13 +12,21 @@
 * [cp](#cp)
 * [netstat](#netstat)
 * [lsof](#lsof)
-## Short Key
+## Terminal
 ```bash
+# ^ is equal to Ctrl
+# A is equal to Alt
+
 ^s            #锁定当前屏幕
 ^q            #解锁当前屏幕
 
-# ^ is equal to Ctrl
-# A is equal to Alt
+# --- command history ---
+^r            #逆向搜索历史
+
+1. input      #输入搜索词后通过连续^r来找到想要的历史命令
+2. Enter      #执行该条命令
+3. Shift+A    #确定此条命令并定位到行首
+4. Shift+E    #确定此条命令并定位到行末
 
 # --- Move ---
 ^a               #光标移至行首
@@ -31,7 +39,7 @@ A+f              #光标右移一个单词
 ^d               #删除光标所在的字符
 ^h               #删除光标前一个字符
 ^w               #删除光标前的一个单词
-A+d            #删除光标后的一个单词
+A+d              #删除光标后的一个单词
 ^u               #删除光标前至行首的所有内容
 ^k               #删除光标至行末的所有内容
 

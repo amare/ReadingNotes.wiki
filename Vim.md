@@ -63,9 +63,11 @@ va' va" va< va( va[ va{            #选中配对符号内的内容以及配对�
 :%s/old/new/g(equal to :g/old/s//new/g)         #替换全部行中所有字符串old为new
 :%s+/parent/old/+/parent2/new/+g                #替换全部行中所有字符串/parent/old/为/parent2/new/,其中使用了+作为新的分隔符
 ```
-### 显示历史命令
+### 其它
 ```bash
 q:            #显示历史命令
+^s            #锁定当前屏幕
+^q            #解锁当前屏幕
 ```
 
 ### 文件

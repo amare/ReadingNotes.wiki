@@ -63,6 +63,18 @@ va' va" va< va( va[ va{            #选中配对符号内的内容以及配对�
 :%s/old/new/g(equal to :g/old/s//new/g)         #替换全部行中所有字符串old为new
 :%s+/parent/old/+/parent2/new/+g                #替换全部行中所有字符串/parent/old/为/parent2/new/,其中使用了+作为新的分隔符
 ```
+## 块编辑
+```bash
+^v                     #进入块编辑模式
+j|k|h|l|w|b            #移动选择所有行的同列
+I                      #在当前光标位置插入
+A                      #在光标后面插入
+c                      #替换选中块
+r                      #替换选中字符
+d                      #删除选中块
+ESC                    #将更改应用于所有行
+```
+
 ### 其它
 ```bash
 q:            #显示历史命令

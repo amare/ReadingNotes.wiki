@@ -26,6 +26,7 @@ Prefix-p            #切换到上一个窗口(previous)
 
 Prefix-w            #列出所有窗口,便于快速切换
 Prefix-C-l          #跳转到上一个工作窗口
+Prefix-,            #重命名当前工作窗口
 ```
 
 ## 面板操作

@@ -14,6 +14,9 @@
 * [lsof](#lsof)
 ## Short Key
 ```bash
+^s            #锁定当前屏幕
+^q            #解锁当前屏幕
+
 # ^ is equal to Ctrl
 # A is equal to Alt
 

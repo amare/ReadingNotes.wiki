@@ -26,8 +26,13 @@ Prefix+p              #切换到上一个窗口(previous)
 Prefix+num            #跳转到编号为num的窗口
 
 Prefix+w              #列出所有窗口,便于快速切换
-Prefix+^l            #跳转到上一个工作窗口
+Prefix+^l             #跳转到上一个工作窗口
 Prefix+,              #重命名当前工作窗口
+
+# 窗口重新排序
+Prefix+:                       #进入tmux的命令行模式
+swap-window -s 4 -t 1          #交换编号分别为1和4的窗口
+move-window -t 0               #当编号为0没有被占用时移动到该位置
 ```
 
 ## 面板操作

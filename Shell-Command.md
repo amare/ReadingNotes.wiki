@@ -128,3 +128,10 @@ cp -a /source_directory/. dest_directory        # 拷贝原文件夹下的所有
 显示当前网络状态
 ## lsof
 查看当前打开的文件,在linux中所有事物都是以文件形式存在,包括网络连接及硬件设备.
+
+## 磁盘空间
+```bash
+du -sh directory       #查看目录的磁盘使用空间
+df -lh                 #查看磁盘的信息
+tree directory         #查看目录的树形结构
+```

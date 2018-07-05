@@ -35,8 +35,9 @@ swap-window -s 4 -t 1          #交换编号分别为1和4的窗口
 move-window -t 0               #当编号为0没有被占用时移动到该位置
 
 # 进入copy模式,浏览屏幕历史
-Prefix+[
-set-windows -g mode-keys vi    # 以vi模式操控tmux屏幕
+Prefix+[                       #进入copy模式
+q                              #退出copy模式
+set-windows -g mode-keys vi    #以vi模式操控tmux屏幕
 ```
 
 ## 面板操作

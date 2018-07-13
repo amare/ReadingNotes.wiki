@@ -19,6 +19,8 @@ command > /dev/null 2>&1        #将标准输出和错误输出全部输出到�
 command &> log                  #将标准输出和错误输出到日志
 [reference](https://blog.csdn.net/ithomer/article/details/9288353)
 
+tee 从标准输入中读取并同时写入到标准输出和指定的文件上
+
 # script
 $@             #所有参数的列表
 $*             #以单字符串的形式传递给脚本的参数

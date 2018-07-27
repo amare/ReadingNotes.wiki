@@ -5,6 +5,12 @@
 vim ~/.bashrc
 setxkbmap -option crtl:swapcaps
 ```
+windows交换按键：
+```
+(1)注册表 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout  
+(2)添加 二进制数值 Scancode Map:00 00 00 00 00 00 00 00 03 00 00 00 1D 00 3A 00 3A 00 1D 00 00 00 00 00  
+```
+
 2. **创建tmux配置文件**
 ```bash
 touch ~/.tmux.conf

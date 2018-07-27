@@ -31,9 +31,15 @@
     ^w + J                    #移动当前分屏至最下侧分屏
     
 #### 更改分屏尺寸
-    ^w + =                    #重置分屏同样至同样高度
-    ^w + -                    #减小当前分屏尺寸
-    ^w + +                    #扩大当前分屏尺寸
+##### 纵向调整：
+    :res(ize) num                  #指定当前窗口为num行
+    :res(ize) +num                 #指定当前窗口高度增减num行
+    :res(ize) -num                 #指定当前窗口为减少num行
+##### 横向调整：
+    :vertical res(ize) num         #指定当前窗口为num列
+    :vertical res(ize) +num        #指定当前窗口高度增减num列
+    :vertical res(ize) -num        #指定当前窗口为减少num列
+
 [VIM的分屏功能](https://coolshell.cn/articles/1679.html)
 
 ### 普通编辑

@@ -34,6 +34,8 @@ Prefix+:                       #进入tmux的命令行模式
 swap-window -s 4 -t 1          #交换编号分别为1和4的窗口
 move-window -t 0               #当编号为0没有被占用时移动到该位置
 
+kill-window -t 4               #终止无响应的窗口
+
 # 进入copy模式,浏览屏幕历史
 Prefix+[                       #进入copy模式
 q                              #退出copy模式

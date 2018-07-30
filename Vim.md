@@ -77,6 +77,7 @@ A                  #在行末插入文本
 /search_word\c                #忽略大小写
 ?search_word                  #反向查找
 q/,q?                         #列出查找历史
+/\<search_word\>              #全字匹配
 ```
 
 ### 匹配符号内容的操作

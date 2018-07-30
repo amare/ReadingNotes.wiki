@@ -45,7 +45,7 @@ kill-window -t 4               #终止无响应的窗口
 # 进入copy模式,浏览屏幕历史
 Prefix+[                       #进入copy模式
 q                              #退出copy模式
-set-windows -g mode-keys vi    #以vi模式操控tmux屏幕
+set-window-option -g mode-keys vi    #以vi模式操控tmux屏幕
 ```
 
 ## 面板操作

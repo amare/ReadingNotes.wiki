@@ -12,7 +12,9 @@
 保存当前的工作进度，回溯到上一个提交点，获得一个干净的工作区。  
 [git-stash用法小结](https://www.cnblogs.com/tocy/p/git-stash-reference.html)
 ### git checkout
+```bash
 git checkout origin/remoteName -b localName   #拉取远程分支到本地，并切换到该分支
+```
 
 ## Examples
 ### 撤销已经push到远端的提交

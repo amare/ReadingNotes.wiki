@@ -19,6 +19,8 @@ console.log(People.plus(1, 2));               // 3
 ```
 
 ### 继承
+[Reference1](http://www.runoob.com/nodejs/nodejs-util.html) 
+[Reference2](https://www.jianshu.com/p/874590cb6c3e)
 ```
 const util = require("util");
 

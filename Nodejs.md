@@ -8,8 +8,7 @@
 function plus(a, b){
     return a + b;
 }
-
-var People = module.exports;                  // People成为了 module.exports 的引用
+var People = module.exports;                  // module.exports 的初始值是一个空对象{}，而 People 成为了 module.exports 的引用,故对 People 属性的更改即是对module.exports 的更改。                  
 People.name = {"lucy", 23}
 People.plus = plus;
 

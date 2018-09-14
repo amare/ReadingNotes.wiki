@@ -6,6 +6,15 @@
 ### git add
 ### git commit
 ### git push
+```
+git push origin <分支名> --force        # 删除当前提交的若干文件后，使用--amend追加信息后push会被拒绝，可以强制提交
+
+
+撤销push
+git log                                # 查看版本
+git reset --hard <版本号>               # 抛弃当前工作区的修改
+git push origin <分支名> --force        # 覆盖掉远端的版本信息，使远端的仓库也回退到相应的版本
+```
 ### git diff
 ### git remote
 ### git stash

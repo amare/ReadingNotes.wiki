@@ -1,0 +1,10 @@
+
+### npm
+### npm init
+在本地目录下初始化一个[`package.json`](http://javascript.ruanyifeng.com/nodejs/packagejson.html)文件
+### npm install
+#### npm install nyc --save-dev
+本地安装nyc，并把包的信息写入`package.json`的`devDependencies`字段。  
+本地安装意味着包将被安装在当前目录的`./node_modules`文件夹下。
+#### npm install -g nyc
+全局安装nyc，全局安装意味着包安装在`/usr/local/lib/node_modules/`下，且在`/usr/local/bin/`下建立可执行文件的软链。

@@ -93,6 +93,18 @@ q/,q?                         #列出查找历史
 /\<search_word\>              #全字匹配
 ```
 
+### Substitute
+```bash
+:m,ns/old/new                                   #替换第m行到第n行中每一行的第一个字符串old为new
+:m,ns/old/new/g                                 #替换第m行到第n行中每一行所有字符串old为new
+#--------------
+:%s/old/new/g(equal to :g/old/s//new/g)         #替换全部行中所有字符串old为new
+:%s+/parent/old/+/parent2/new/+g                #替换全部行中所有字符串/parent/old/为/parent2/new/,其中使用了+作为新的分隔符
+:%s/\<old\>/new/g                               #替换全部行中的old单词为new单词
+:s/[a-z]\([0-9]\)/\1/g                          #在替换时保留搜索到的指定组号的匹配内容
+```
+[Search_and_replace](http://vim.wikia.com/wiki/Search_and_replace#Details)
+
 ### 匹配符号内容的操作
 ```bash
 yi' yi" yi< yi( yi[ yi{            #复制配对符号内的内容
@@ -106,15 +118,6 @@ vi' vi" vi< vi( vi[ vi{            #选中配对符号内的内容
 va' va" va< va( va[ va{            #选中配对符号内的内容以及配对符号
 ```
 
-### 替换字符串
-```bash
-:m,ns/old/new                                   #替换第m行到第n行中每一行的第一个字符串old为new
-:m,ns/old/new/g                                 #替换第m行到第n行中每一行所有字符串old为new
-#--------------
-:%s/old/new/g(equal to :g/old/s//new/g)         #替换全部行中所有字符串old为new
-:%s+/parent/old/+/parent2/new/+g                #替换全部行中所有字符串/parent/old/为/parent2/new/,其中使用了+作为新的分隔符
-:%s/\<old\>/new/g                               #替换全部行中的old单词为new单词
-```
 ### 块编辑
 ```bash
 ^v                     #进入块编辑模式

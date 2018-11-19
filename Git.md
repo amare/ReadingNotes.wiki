@@ -1,8 +1,14 @@
 # Quick Navigation
-* [Git Commands](#Git Commands)
+* [Git Commands](#Git-Commands)
 * [Examples](#Examples)
 
 ## Git Commands
+### git clone
+```
+            branch   submodules   The number of submodules fetched at the same time
+              |          |               | 
+git clone -b dev --recurse-submodules -j 3 git@git.jd.com:bag/mlp.jd.com.git
+```
 ### git add
 ### git commit
 ```

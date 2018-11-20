@@ -10,9 +10,14 @@ var obj = {
   x: 2,
 };
 
-// 单独执行
+// 全局环境执行
 f() // 1
 
-// obj 环境执行
+// obj环境执行
 obj.f() // 2
 ```
+**全局环境**  
+![javascript_this_global](https://www.wangbase.com/blogimg/asset/201806/bg2018061804.png)  
+
+**obj环境**    
+![javascript_this_obj](https://www.wangbase.com/blogimg/asset/201806/bg2018061805.png)

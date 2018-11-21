@@ -27,7 +27,7 @@ obj.f() // 2
 **obj环境**    
 ![javascript_this_obj](https://www.wangbase.com/blogimg/asset/201806/bg2018061805.png)
 
-## async-await
+## [async-await](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Statements/async_function)
 async是“异步”，而await可以认为是"异步等待"。故`async`用于申明一个function是异步的，而`await`用于等待一个异步方法执行完成。
 ### async起什么作用
 async函数（包含函数语句、函数表达式、Lambda表达式）会返回一个`Promise对象`，如果在函数中return一个直接量，async会把这个直接量通过 Promise.resolve()封装成Promise对象，如果函数没有返回值，则会返回`Promise.resolve(undefined)`。
@@ -37,19 +37,24 @@ await等待的是一个表达式，这个表达式的计算结果是Promise对�
 await是个运算符，用于组成表达式，await表达式的运算结果取决于它等的东西。如果它等到的不是一个Promise对象，那await表达式的运算结果就是它等到的东西，并且**在等待期间不会阻塞后面的代码**；如果它等到的是一个Promise对象，await就忙起来了，它**会阻塞后面的代码**，等着Promise对象resolve，然后得到resolve的值，作为await表达式的运算结果。
 #### Example1 - 是否会阻塞后面的代码
 ```javascript
-function takeLongTime() {
-    return new Promise(resolve => {
-        setTimeout(() => resolve("long_time_value"), 1000);
-    });
+function takeLongTimeNormal() {
+    setTimeout(() => console.log("takeLongTimeNormal"), 1000);
+}
+async function testNormal() {
+    await takeLongTimeNormal();
+    console.log("leave testNormal");
 }
 
+function takeLongTime() {
+    return new Promise(resolve => {
+        setTimeout(() => resolve("takeLongTime"), 2000);
+    });
+}
 async function test() {
     const v = await takeLongTime();
     console.log(v);
-    console.log('leave test');
+    console.log("leave test");
 }
-
-
 
 test();
 testNormal();

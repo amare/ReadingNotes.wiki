@@ -233,3 +233,42 @@ dbFuc()
 // > Array ["aaa-suffix", "bbb-suffix", "ccc-suffix"]
 ```
 [async函数的含义和用法](http://www.ruanyifeng.com/blog/2015/05/async.html)
+
+// 长时间任务发出终止信号时重启任务（貌似很ugly）
+```javascript
+'use strict'
+
+var EventEmitter = require('events').EventEmitter;
+var myEmitter = new EventEmitter();
+
+async function test() {
+  var number = 0;
+  while(true) {
+    number += 1;
+    console.log('enter loop: ' + number);
+    await new Promise((resolve, reject) => {
+      setTimeout(resolve, 2000, 2);
+    })
+      .then(async function(res) {
+      setTimeout(() => myEmitter.emit('haha', 'haha'), 300);
+
+      await new Promise((resolve) => {
+        myEmitter.once('haha', (res) => {
+          console.log('haha happen');
+          resolve(res);
+        })
+      });
+
+      console.log(res);
+    })
+      .catch(err => {
+      console.log(err);
+    });
+
+    console.log('leave loop: ' + number + '\n');
+  }
+}
+
+test()
+
+```

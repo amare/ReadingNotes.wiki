@@ -272,3 +272,96 @@ async function test() {
 test()
 
 ```
+
+#### Example6 - [async/await 执行顺序详解](https://segmentfault.com/a/1190000011296839)
+很多人以为await会一直等待之后的表达式执行完之后才会继续执行后面的代码，实际上await是一个让出线程的标志。await后面的函数会先执行一遍，然后就会跳出整个async函数来执行后面js栈的代码。等本轮事件循环执行完了之后又会跳回到async函数中等待await
+后面表达式的返回值，如果返回值为非promise则继续执行async函数后面的代码，否则将返回的promise放入`promise队列`
+```javascript
+function testSometing() {
+    console.log("执行testSometing");
+    return "testSometing";
+}
+
+async function testAsync() {
+    console.log("执行testAsync");
+    return Promise.resolve("hello async");
+}
+
+async function test() {
+    console.log("test start...");
+    const v1 = await testSometing();//关键点1
+    console.log(v1);
+    const v2 = await testAsync();
+    console.log(v2);
+    console.log(v1, v2);
+}
+
+setTimeout(() => console.log("Time out"), 0);
+
+test();
+
+var promise = new Promise((resolve)=> { console.log("promise start.."); resolve("promise");});//关键点2
+promise.then((val)=> console.log(val));
+
+console.log("test end...")
+
+// output
+// > test start...
+// > 执行testSometing
+// > promise start..
+// > test end...
+// > testSometing
+// > 执行testAsync
+// > promise
+// > hello async
+// > testSometing hello async
+```
+```javascript
+function testAsync0() {
+    console.log("执行testAsync0");
+    return Promise.resolve("hello async0");
+}
+
+async function testAsync1() {
+    console.log("执行testAsync1");
+    return Promise.resolve("hello async1");
+}
+
+async function testAsync2() {
+    console.log("执行testAsync2");
+    return Promise.resolve("hello async2");
+}
+
+async function test() {
+  console.log("test begin");
+  const v0 = testAsync0();
+  v0.then(val => console.log(val));
+  const v1 = testAsync1();
+  v1.then(val => console.log(val));
+  const v2 = await testAsync2();
+  console.log(v2);
+  console.log("test end");
+}
+
+test()
+var promise = new Promise((resolve, reject) => {
+  console.log("promise start");
+  resolve("outside-promise");
+});
+promise
+  .then(val => console.log(val) );
+console.log("Final line")
+
+// output
+// > "test begin"
+// > "执行testAsync0"
+// > "执行testAsync1"
+// > "执行testAsync2"
+// > "promise start"
+// > "Final line"
+// > "hello async0"
+// > "outside-promise"
+// > "hello async1"
+// > "hello async2"
+// > "test end"
+```

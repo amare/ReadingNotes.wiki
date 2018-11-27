@@ -13,6 +13,7 @@
 * [netstat](#netstat)
 * [lsof](#lsof)
 * [sudo](#sudo)
+* [crontab](#crontab)
 ## Terminal
 ```bash
 # ^ is equal to Ctrl
@@ -139,7 +140,15 @@ tree directory         #查看目录的树形结构
 
 ## sudo
 给某个用户的某条命令添加权限
-```shell
+```zsh
 sudo visudo
 john ALL = NOPASSWD: /sbin/poweroff, /sbin/start, /sbin/stop
 ```
+
+## [crontab](https://linuxtools-rst.readthedocs.io/zh_CN/latest/tool/crontab.html)
+添加定时任务
+```console
+crontab -l        # 列出当前定时任务
+crontab -e        # 编辑定时任务
+```
+注：MacOS `/var/mail/guopeisong`会收集错误信息

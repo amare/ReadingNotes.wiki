@@ -12,6 +12,7 @@
 * [cp](#cp)
 * [netstat](#netstat)
 * [lsof](#lsof)
+* [sudo](#sudo)
 ## Terminal
 ```bash
 # ^ is equal to Ctrl
@@ -134,4 +135,11 @@ cp -a /source_directory/. dest_directory        # 拷贝原文件夹下的所有
 du -sh directory       #查看目录的磁盘使用空间
 df -lh                 #查看磁盘的信息
 tree directory         #查看目录的树形结构
+```
+
+## sudo
+给某个用户的某条命令添加权限
+```shell
+sudo visudo
+john ALL = NOPASSWD: /sbin/poweroff, /sbin/start, /sbin/stop
 ```

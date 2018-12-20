@@ -8,6 +8,7 @@
    * [单引号](#单引号)
    * [字符串拼接](#字符串拼接)
  * [echo](#echo)
+ * [Variable](#Variable)
 ## 特殊符号
 ```bash
 # redirect
@@ -118,3 +119,9 @@ echo -e "haha\c" >> haha
 cat haha
 # haha[guopeisong@A02-R12-I160-19 
 ```
+## Variable
+### [Capturing multiple line output into a Bash variable](https://stackoverflow.com/questions/613572/capturing-multiple-line-output-into-a-bash-variable)
+1. echo "$RESULT"
+2. echo $RESULT   
+
+(1) the double-quoted version of the variable (echo "$RESULT") preserves internal spacing of the value exactly as it is represented in the variable — newlines, tabs, multiple blanks and all — whereas (2) the unquoted version (echo $RESULT) replaces each sequence of one or more blanks, tabs and newlines with a single space. Thus (1) preserves the shape of the input variable, whereas (2) creates a potentially very long single line of output with 'words' separated by single spaces (where a 'word' is a sequence of non-whitespace characters; there needn't be any alphanumerics in any of the words).

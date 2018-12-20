@@ -13,6 +13,7 @@
    * [其它](#其它)
    * [文件](#文件)
    * [标记](#标记)
+   * [全局命令](#全局命令)
 
 ## Configure
 
@@ -101,7 +102,12 @@ gUU                #将当前行的字母改成大写
 3gUU               #将从光标开始到下面3行字母改成大写
 guw                #将光标下的单词改成小写
 gUw                #将光标下的单词改成大写
+
+# --- 行的合并 ---
+3J                 #将光标所在行及以下两行共三行合并成一行
+:10,15j            #第10行到第15行join
 ```
+
 
 ### Search
 ```bash
@@ -192,3 +198,21 @@ m[a-z]                     # 标记当前光标位置(可选26个英文字母)
 'a                         # 光标移动到a标记所在行的列
 ''                         # 光标跳转回上一次所在位置
 ```
+
+### [全局命令](http://einverne.github.io/post/2017/10/vim-global.html)
+```
+:[range]global[!]/{pattern}/{command}
+
+# [range] 指定文本范围,默认为整个文档
+# pattern 在范围 range 内的行如果匹配 pattern，则执行 command
+# ! 表示取反，也就是不匹配的行，也可以使用 vglobal
+# command 默认是打印文本
+
+:1,$g/^/pu _        # will paste the blackhole register, which is empty so we get a blank line
+```
+整个命令可以理解成，在 range 范围内匹配 patter 的行执行 Ex command。所有的 Ex command 可以使用 :help ex-cmd 来查看。  
+常用的 Ex command 可以参考如下例子：  
+* d 删除
+* m 移动
+* t 拷贝
+* s 替换

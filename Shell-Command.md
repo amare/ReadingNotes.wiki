@@ -55,6 +55,23 @@ A+c              #光标当前所在字母大写
 ```
 ## find
 ## awk
+### [分隔符](http://www.zsythink.net/archives/1357)
+输入分隔符 **F**ield **S**eparator
+```bash
+$ cat test
+abc#123#def
+$ awk -v FS='#' '{print $1,$2}' test
+abc 123 def
+# 其中-v选项用于指定变量
+```
+输出分隔符 **O**utpu **F**ield **S**eparator
+```bash
+$ cat test
+abc#123#def
+$ awk -v FS='#' -v OFS=':' '{print $1,$2}' test
+abc:123:def
+# 其中-v选项用于指定变量
+```
 ## test
 ## less
 ### 导航

@@ -218,6 +218,8 @@ m[a-z]                     # 标记当前光标位置(可选26个英文字母)
 # command 默认是打印文本
 
 :1,$g/^/pu _        # will paste the blackhole register, which is empty so we get a blank line
+:g/^<none>$/.-1,.d  # 删除匹配<none>行与上一行，.表示当前行
+:g/^<none>$/.,.+2d  # 删除匹配<none>行与后两行
 ```
 整个命令可以理解成，在 range 范围内匹配 patter 的行执行 Ex command。所有的 Ex command 可以使用 :help ex-cmd 来查看。  
 常用的 Ex command 可以参考如下例子：  

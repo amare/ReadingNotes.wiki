@@ -14,3 +14,8 @@
 # 获取所有node，其包含的某个taint值为face(node.bcc.jd.com/dedicated=face)
 kubectl get nodes -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.spec.taints[?(@.value=="face")]}{"\n"}{end}' | grep face  
 ```
+
+```bash
+# 获取所有使用tf1.8镜像的用户
+kubectl -n mlp get pods  -o=custom-columns=POD_NAME:.metadata.name,IMAGE_NAME:.spec.containers[0].image | grep -E 'jupyter-' | grep tf1.8
+```

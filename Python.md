@@ -1,6 +1,7 @@
 # Quick Navigation
 * [装饰器](#decorator)
 * [语法糖](#语法糖)
+* [碎片](#碎片)
 
 ## [decorator](https://foofish.net/python-decorator.html)
 装饰器的作用就是**为已经存在的对象添加额外的功能**。它经常用于有切面需求的场景，比如：插入日志、性能测试、事务处理、缓存、权限校验等场景。有了装饰器，我们可以抽离出大量与函数功能本身无关的雷同代码到装饰器中并继续重用。在下面这个例子中，函数进入和退出时，被称为一个`横切面`，这种编程方式被称为面向切面的编程。
@@ -117,3 +118,9 @@ finally:
 2. 然后，开始执行with-block中的语句，不论成功失败(比如发生异常、错误，设置sys.exit())，在with-block执行完成后，会执行expression中的__exit__函数。  
 
 [with...as的用法](https://blog.csdn.net/qiqicos/article/details/79200089)
+
+
+## 碎片
+### package和module区别？
+- module - 在Python中，一个`.py文件`就称之为一个模块
+- package - 为了避免模块冲突，将多个模块组织到目录中，这个目录成为包，且必须包含一个`__init_.py文件`

@@ -61,6 +61,15 @@ Prefix+j            #切换到下侧面板
 
 Prefix+q            #显示当前窗口所有面板编号,输入编号跳转到相应面板
 Prefix+;            #跳转到上一个工作面板
+
+Prefix+space        # 尝试下一个面板布局
+Prefix+             # Arrange panes in one of the five preset layouts, M is Esc or Option:
+  M-1    even-horizontal
+  M-2    even-vertical
+  M-3    main-horizontal
+  M-4    main-vertical
+  M-5    tiled
+  
 ```
 ## 会话操作
 ```bash
